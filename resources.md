@@ -12,11 +12,11 @@ YOUTUBE
 
 C Libraries
 -----------
- . **termios.h** : Used to modify terminal attrbiutes.
- . **unistd.h**  : Used to get and set terminal attributes, also read input from stdin file.
- . **time.h**    : Used to cap framerates using sleep() and nanosleep() and seed the random number generator.
- . **stdlib.h**  : Used to generate random coordinates for apples to spawn.
- . **stdio.h**   : Used to draw on screen using printf and escape sequences. 
+ 1. **termios.h** : Used to modify terminal attrbiutes.
+ 2. **unistd.h**  : Used to get and set terminal attributes, also read input from stdin file.
+ 3. **time.h**    : Used to cap framerates using sleep() and nanosleep() and seed the random number generator.
+ 4. **stdlib.h**  : Used to generate random coordinates for apples to spawn.
+ 5. **stdio.h**   : Used to draw on screen using printf and escape sequences. 
 
 Others
 -------
